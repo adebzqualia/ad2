@@ -1,0 +1,2 @@
+[console_scripts]
+pops-validator = pops_validator.cli:main

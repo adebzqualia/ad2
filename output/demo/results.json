@@ -1,0 +1,337 @@
+{
+  "countries": [
+    {
+      "analysis_error": null,
+      "anomalies": [],
+      "country": "Belgique",
+      "file_name": "Belgique.xlsx",
+      "metrics": {
+        "completed_kpi_inputs": 0,
+        "deleted_prefilled_kpi_values": 0,
+        "expected_kpi_inputs": 0,
+        "formulas_added": 0,
+        "formulas_deleted": 0,
+        "formulas_modified": 0,
+        "formulas_replaced_by_values": 0,
+        "kpi_columns_added": 0,
+        "kpi_columns_deleted": 0,
+        "kpi_received_columns": 0,
+        "kpi_received_rows": 0,
+        "kpi_rows_added": 0,
+        "kpi_rows_deleted": 0,
+        "kpi_sent_columns": 0,
+        "kpi_sent_rows": 0,
+        "modified_prefilled_kpi_values": 0,
+        "potentially_affected_sheets": 0,
+        "received_sheet_count": 0,
+        "ref_errors": 0,
+        "root_anomalies": 0,
+        "sent_sheet_count": 0,
+        "unexpected_external_links": 0
+      },
+      "notes": [
+        "Fichier reçu manquant : aucune analyse possible."
+      ],
+      "pairing_ambiguous": false,
+      "received_path": null,
+      "sent_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\sent\\Belgique.xlsx",
+      "status": "NOT_ANALYSED"
+    },
+    {
+      "analysis_error": null,
+      "anomalies": [
+        {
+          "code": "FORMULA_REPLACED",
+          "confirmed_impacts": [],
+          "dependencies": {
+            "affected_sheets": [
+              "Synthèse"
+            ],
+            "direct_formula_count": 1,
+            "example_cells": [
+              "'Synthèse'!B4"
+            ],
+            "indirect_formula_count": 0,
+            "truncated": false
+          },
+          "details": {},
+          "expected": "='KPIs'!C3+'KPIs'!D3",
+          "label": null,
+          "location": "B3",
+          "received": 0.38,
+          "recommendation": "Restaurer la formule depuis le modèle envoyé.",
+          "severity": "ERROR",
+          "sheet": "Calculs",
+          "title": "Formule remplacée par une valeur",
+          "uncertainty": null
+        },
+        {
+          "code": "PREFILLED_KPI_CHANGED",
+          "confirmed_impacts": [],
+          "dependencies": {
+            "affected_sheets": [
+              "Calculs",
+              "Synthèse"
+            ],
+            "direct_formula_count": 1,
+            "example_cells": [
+              "Calculs!B2",
+              "'Synthèse'!B3"
+            ],
+            "indirect_formula_count": 1,
+            "truncated": false
+          },
+          "details": {},
+          "expected": 1250000,
+          "label": "REV / Chiffre d'affaires",
+          "location": "C2",
+          "received": 1100000,
+          "recommendation": "Confirmer la modification avec le pays ou restaurer la valeur du modèle.",
+          "severity": "WARNING",
+          "sheet": "KPIs",
+          "title": "Valeur KPI préremplie modifiée",
+          "uncertainty": null
+        }
+      ],
+      "country": "Espagne",
+      "file_name": "Espagne.xlsx",
+      "metrics": {
+        "completed_kpi_inputs": 0,
+        "deleted_prefilled_kpi_values": 0,
+        "expected_kpi_inputs": 3,
+        "formulas_added": 0,
+        "formulas_deleted": 0,
+        "formulas_modified": 0,
+        "formulas_replaced_by_values": 1,
+        "kpi_columns_added": 0,
+        "kpi_columns_deleted": 0,
+        "kpi_received_columns": 5,
+        "kpi_received_rows": 4,
+        "kpi_rows_added": 0,
+        "kpi_rows_deleted": 0,
+        "kpi_sent_columns": 5,
+        "kpi_sent_rows": 4,
+        "modified_prefilled_kpi_values": 1,
+        "potentially_affected_sheets": 2,
+        "received_sheet_count": 3,
+        "ref_errors": 0,
+        "root_anomalies": 2,
+        "sent_sheet_count": 3,
+        "unexpected_external_links": 0
+      },
+      "notes": [],
+      "pairing_ambiguous": false,
+      "received_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\received\\Espagne.xlsx",
+      "sent_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\sent\\Espagne.xlsx",
+      "status": "ERROR"
+    },
+    {
+      "analysis_error": null,
+      "anomalies": [],
+      "country": "France",
+      "file_name": "France.xlsx",
+      "metrics": {
+        "completed_kpi_inputs": 2,
+        "deleted_prefilled_kpi_values": 0,
+        "expected_kpi_inputs": 3,
+        "formulas_added": 0,
+        "formulas_deleted": 0,
+        "formulas_modified": 0,
+        "formulas_replaced_by_values": 0,
+        "kpi_columns_added": 0,
+        "kpi_columns_deleted": 0,
+        "kpi_received_columns": 5,
+        "kpi_received_rows": 4,
+        "kpi_rows_added": 0,
+        "kpi_rows_deleted": 0,
+        "kpi_sent_columns": 5,
+        "kpi_sent_rows": 4,
+        "modified_prefilled_kpi_values": 0,
+        "potentially_affected_sheets": 0,
+        "received_sheet_count": 3,
+        "ref_errors": 0,
+        "root_anomalies": 0,
+        "sent_sheet_count": 3,
+        "unexpected_external_links": 0
+      },
+      "notes": [],
+      "pairing_ambiguous": false,
+      "received_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\received\\France.xlsx",
+      "sent_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\sent\\France.xlsx",
+      "status": "OK"
+    },
+    {
+      "analysis_error": null,
+      "anomalies": [
+        {
+          "code": "KPI_COLUMN_DELETED",
+          "confirmed_impacts": [],
+          "dependencies": {
+            "affected_sheets": [],
+            "direct_formula_count": 0,
+            "example_cells": [],
+            "indirect_formula_count": 0,
+            "truncated": false
+          },
+          "details": {
+            "axis": "column",
+            "count": 1
+          },
+          "expected": "Présent dans le modèle",
+          "label": "budget",
+          "location": "E",
+          "received": "Supprimé",
+          "recommendation": "Demander une nouvelle version issue du modèle d'origine.",
+          "severity": "ERROR",
+          "sheet": "KPIs",
+          "title": "Colonne KPI supprimée",
+          "uncertainty": null
+        },
+        {
+          "code": "REF_ERROR",
+          "confirmed_impacts": [
+            "La formule du modèle a été matériellement modifiée."
+          ],
+          "dependencies": {
+            "affected_sheets": [
+              "Synthèse"
+            ],
+            "direct_formula_count": 1,
+            "example_cells": [
+              "'Synthèse'!B3"
+            ],
+            "indirect_formula_count": 0,
+            "truncated": false
+          },
+          "details": {},
+          "expected": "='KPIs'!C2+'KPIs'!D2",
+          "label": null,
+          "location": "B2",
+          "received": "=#REF!+'KPIs'!D2",
+          "recommendation": "Restaurer la formule depuis le modèle envoyé et vérifier ses sources.",
+          "severity": "ERROR",
+          "sheet": "Calculs",
+          "title": "Référence Excel cassée (#REF!)",
+          "uncertainty": null
+        }
+      ],
+      "country": "Italie",
+      "file_name": "Italie.xlsx",
+      "metrics": {
+        "completed_kpi_inputs": 0,
+        "deleted_prefilled_kpi_values": 0,
+        "expected_kpi_inputs": 3,
+        "formulas_added": 0,
+        "formulas_deleted": 0,
+        "formulas_modified": 1,
+        "formulas_replaced_by_values": 0,
+        "kpi_columns_added": 0,
+        "kpi_columns_deleted": 1,
+        "kpi_received_columns": 4,
+        "kpi_received_rows": 4,
+        "kpi_rows_added": 0,
+        "kpi_rows_deleted": 0,
+        "kpi_sent_columns": 5,
+        "kpi_sent_rows": 4,
+        "modified_prefilled_kpi_values": 0,
+        "potentially_affected_sheets": 1,
+        "received_sheet_count": 3,
+        "ref_errors": 1,
+        "root_anomalies": 2,
+        "sent_sheet_count": 3,
+        "unexpected_external_links": 0
+      },
+      "notes": [],
+      "pairing_ambiguous": false,
+      "received_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\received\\Italie.xlsx",
+      "sent_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\sent\\Italie.xlsx",
+      "status": "ERROR"
+    },
+    {
+      "analysis_error": null,
+      "anomalies": [],
+      "country": "Portugal",
+      "file_name": "Portugal.xlsx",
+      "metrics": {
+        "completed_kpi_inputs": 0,
+        "deleted_prefilled_kpi_values": 0,
+        "expected_kpi_inputs": 0,
+        "formulas_added": 0,
+        "formulas_deleted": 0,
+        "formulas_modified": 0,
+        "formulas_replaced_by_values": 0,
+        "kpi_columns_added": 0,
+        "kpi_columns_deleted": 0,
+        "kpi_received_columns": 0,
+        "kpi_received_rows": 0,
+        "kpi_rows_added": 0,
+        "kpi_rows_deleted": 0,
+        "kpi_sent_columns": 0,
+        "kpi_sent_rows": 0,
+        "modified_prefilled_kpi_values": 0,
+        "potentially_affected_sheets": 0,
+        "received_sheet_count": 0,
+        "ref_errors": 0,
+        "root_anomalies": 0,
+        "sent_sheet_count": 0,
+        "unexpected_external_links": 0
+      },
+      "notes": [
+        "Fichier reçu sans modèle envoyé correspondant : aucune comparaison possible."
+      ],
+      "pairing_ambiguous": false,
+      "received_path": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\received\\Portugal.xlsx",
+      "sent_path": null,
+      "status": "NOT_ANALYSED"
+    }
+  ],
+  "discovered_sent_file_count": 4,
+  "generated_at": "2026-08-13T03:15:03+00:00",
+  "kpi_sheet": "KPIs",
+  "metrics": {
+    "analysed_compliant_percentage": 33.3,
+    "compliant_percentage": 25.0,
+    "countries_with_kpi_structure_changes": 1,
+    "error_countries": 2,
+    "expected_country_files": 4,
+    "matched_files": 3,
+    "missing_received_files": 1,
+    "missing_sent_files": 1,
+    "most_affected_sheets": [
+      [
+        "Calculs",
+        2
+      ],
+      [
+        "KPIs",
+        2
+      ]
+    ],
+    "not_analysed_countries": 2,
+    "ok_countries": 1,
+    "root_anomalies_by_severity": {
+      "ERROR": 3,
+      "WARNING": 1
+    },
+    "root_anomalies_by_type": {
+      "FORMULA_REPLACED": 1,
+      "KPI_COLUMN_DELETED": 1,
+      "PREFILLED_KPI_CHANGED": 1,
+      "REF_ERROR": 1
+    },
+    "total_deleted_prefilled_kpi_values": 0,
+    "total_formulas_added": 0,
+    "total_formulas_modified_or_deleted": 1,
+    "total_formulas_replaced_by_values": 1,
+    "total_kpi_columns_added": 0,
+    "total_kpi_columns_deleted": 1,
+    "total_kpi_rows_added": 0,
+    "total_kpi_rows_deleted": 0,
+    "total_modified_prefilled_kpi_values": 1,
+    "total_ref_errors": 1,
+    "warning_countries": 0
+  },
+  "received_directory": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\received",
+  "sent_directory": "C:\\Users\\adnan\\Documents\\ChatGPT\\POPS_AD2\\demo_data\\sent",
+  "tool_version": "0.1.0"
+}
